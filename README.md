@@ -12,3 +12,11 @@ I build AI agent runtimes, RAG pipelines and the full-stack apps around them, us
 
 - Website: https://linkangjun.com
 - Email: hello@linkangjun.com
+
+## Contact
+
+- Email: [linkangjun.ai@gmail.com](mailto:linkangjun.ai@gmail.com)
+- WeChat: ColinLin-WX
+- Website: [linkangjun.com](https://linkangjun.com)
+- X: [@lin_colin](https://x.com/lin_colin)
+- CSDN: [几秋别](https://blog.csdn.net/dgdwa)
