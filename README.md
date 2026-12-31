@@ -8,14 +8,9 @@ I build AI agent runtimes, RAG pipelines and the full-stack apps around them, us
 - [Agent Revision Lab](https://github.com/linkangjun/agent-revision-lab): a TypeScript agent harness and workbench for goal revisions, stale approvals and crash recovery.
 - Writing: an Agent Runtime engineering series, RAG case studies and LeetCode Hot 100 solutions on [linkangjun.com](https://linkangjun.com/en/).
 
-## Links
-
-- Website: https://linkangjun.com
-- Email: hello@linkangjun.com
-
 ## Contact
 
-- Email: [linkangjun.ai@gmail.com](mailto:linkangjun.ai@gmail.com)
+- Email: [3184016460@qq.com](mailto:3184016460@qq.com)
 - WeChat: ColinLin-WX
 - Website: [linkangjun.com](https://linkangjun.com)
 - X: [@ColinLin_X](https://x.com/ColinLin_X)
